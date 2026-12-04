@@ -8,3 +8,5 @@
 2026-11-20 | Issue #7 | 6 | Chris Hacopian
 2026-11-27 | Issue #8 | 7 | Ronny Cruz
 2026-11-27 | Issue #8 | 8 | Gavin Fien
+2026-12-04 | Issue #9 | 9 | Jackson Kent
+2026-12-04 | Issue #9 | 10 | Miguel Sime Jr.
