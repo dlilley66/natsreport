@@ -6,6 +6,7 @@
 # roster claim must match the Nationals org (or be marked data-ok) before it
 # can ship. A failing issue is never added here.
 e38118b7fb42d0c28ebce0686121d85e0ab932dd0f10581126649b11ce355ad4  newsletter/issue-1.html
+de50e5d179e837b0a406ab4bbe6651d562871c393ccf63aafad44c883d44cd2e  newsletter/issue-10.html
 2f8e514dfb854cf8e2e4aff6f11d6413316bdc3e8591e252b90740bbcb02d30a  newsletter/issue-2.html
 916d6aba13326afba432559f543d243f34be48e71f77825718f7d31145000e32  newsletter/issue-3.html
 2d1f21e2eb14d277d9b106b93a978e4bf5930a8cabdfcb99b78dc3f539440a98  newsletter/issue-4.html
