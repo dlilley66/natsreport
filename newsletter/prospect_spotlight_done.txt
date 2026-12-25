@@ -14,3 +14,5 @@
 2026-12-11 | Issue #10 | 12 | Luis Perales
 2026-12-18 | Issue #11 | 13 | Ethan Petry
 2026-12-18 | Issue #11 | 14 | Yoel Tejeda Jr.
+2026-12-25 | Issue #12 | 13 | Chase Brunson
+2026-12-25 | Issue #12 | 14 | Jack Cebert
