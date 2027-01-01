@@ -16,3 +16,5 @@
 2026-12-18 | Issue #11 | 14 | Yoel Tejeda Jr.
 2026-12-25 | Issue #12 | 13 | Chase Brunson
 2026-12-25 | Issue #12 | 14 | Jack Cebert
+2027-01-01 | Issue #13 | 15 | Coy James
+2027-01-01 | Issue #13 | 16 | Samil Serrano
